@@ -4,7 +4,7 @@ Privacy policy • 26 December 2026
 
 ## Who runs the game
 
-Flying Wiener is provided by the developer listed on our App Store page. For privacy requests, use the App Support link on that page. You can play without creating an account.
+Flying Wiener is provided by the developer listed on our App Store page. For privacy requests, email [kubikkohoutek88@gmail.com](mailto:kubikkohoutek88@gmail.com). You can play without creating an account.
 
 ## Your progress
 
@@ -28,7 +28,7 @@ Google and its partners set their own retention periods and may process informat
 
 ## Your rights
 
-Depending on where you live, you may request access, correction, deletion, restriction or portability of your information, object to processing, withdraw consent or complain to your local data protection authority. We cannot retrieve a save kept only on your device. Contact us through App Support for help, including concerns about a child’s information.
+Depending on where you live, you may request access, correction, deletion, restriction or portability of your information, object to processing, withdraw consent or complain to your local data protection authority. We cannot retrieve a save kept only on your device. Email us at the address above for help, including concerns about a child’s information.
 
 ## Changes
 
